@@ -1,0 +1,1449 @@
+@font-face {
+    font-family: 'download';
+    src: url('font/download.woff') format('woff');
+}
+@font-face {
+    font-family: 'displaymedium';
+    src: url('font/HelveticaNowDisplayMedium.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'nowtext';
+    src: url('font/HelveticaNowText.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'medium';
+    src: url('font/HelveticaNowTextMedium.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'nike300';
+    src: url('font/Nike-Futura-ot-300.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'nikefutura';
+    src: url('font/Nike-Futura.woff2') format('woff2');
+}
+@keyframes slide-search-results-tray {
+    0% {
+        right: -100px;
+    }
+    100% {
+        right: 0px;
+    }
+}
+@keyframes animation-npr22l {
+    0% {
+        opacity: 0;
+        transform: translateX(5%);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+@keyframes _2qDSHYT7 {
+    0% {
+        display: none;
+        opacity: 0;
+    }
+    1% {
+        display: block;
+        opacity: 0;
+    }
+    100% {
+        display: block;
+        opacity: 1;
+    }
+}
+@keyframes open {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+        padding-bottom: 30px;
+    }
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+}
+.find-store {
+    display: none;
+}
+.header {
+    position: relative;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    align-items: center;
+    padding: 0 24px;
+    max-width: 1920px;
+}
+.nike-header-logo {
+    display: inline-flex;
+    height: 59px;
+    grid-column: span 5;
+    width: 59px;
+    margin: 1px 0;
+    color: #111;
+    cursor: pointer;
+    background: transparent;
+}
+.nike-header-logo-svg {
+    transform: scale(1.33);
+    height: 100%;
+    width: 100%;
+}
+.nike-header-categories {
+    height: 60px;
+    grid-column: span 1;
+}
+.nike-header-categories-nav {
+    display: none;
+}
+.favorite-svg {
+    display: none;
+}
+.nike-header-sidebar {
+    grid-column: span 6;
+    display: flex;
+    float: right;
+    gap: 4px;
+    margin-top: -2px;
+    justify-content: flex-end;
+}
+.nike-header-button {
+    color: #111;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+    padding: 6px;
+    width: unset;
+    min-height: unset;
+}
+ .search-container {
+    min-height: 100%;
+    right: 0;
+    width: 100%;
+    opacity: 1;
+    top: 0;
+    visibility: visible;
+    z-index: 100;
+    animation: slide-search-results-tray 400ms cubic-bezier(0.6, 0, 0.1, 1);
+    position: absolute;
+    background: #fff;
+    transition: opacity 200ms cubic-bezier(0.6, 0, 0.1, 1);
+    display: none;
+ }
+ .active {
+    display: block;
+ }
+.nike-header-search-input {
+    top: 0;
+    padding-top: 12px;
+    position: fixed;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    display: grid;
+    grid-template-columns: 0% 80% 20%;
+    justify-content: end;
+    align-items: center;
+}
+.search-input {
+    width: 100%;
+    padding-inline-start: 24px;
+    z-index: 102;
+    grid-column: unset;
+    display: flex;
+    column-gap: 12px;
+}
+.search-input-box {
+    background: #e5e5e5;
+    font-size: 1rem;
+    font-weight: 500;
+    font-family: 'medium';
+    cursor: text;
+    border-radius: 0;
+    margin: 0;
+    padding: 7px 0px 9px 8px;
+    width: 234px;
+    box-sizing: border-box;
+    color: #111;
+    height: 36px;
+    border-top-right-radius: 24px;
+    border-bottom-right-radius: 24px;
+    -webkit-font-smoothing: antialiased;
+}
+.search-input-box::placeholder {
+    color: #111;
+}
+.search-input-btn {
+    color: #fff;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+    padding-left: 6px;
+    width: unset;
+    min-height: unset;
+    background: #cacacb;
+    border-radius: 30px;
+    margin-bottom: -1px;
+}
+.search-input-btn::before {
+    border-color: transparent;
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: 30px;
+}
+.search-input-btn svg {
+    background-color: #cacacb;
+    color: #111;
+}
+.nike-search-cancel {
+    transform: scale(1);
+    padding-inline-end: 24px;
+    z-index: 102;
+    visibility: visible;
+    opacity: 1;
+    height: auto;
+    width: auto;
+    justify-self: end;
+    margin-right: -75px;
+    color: #111;
+}
+.nike-search-cancel-button {
+    font-size: 1rem;
+    font-weight: 500;
+    font-family: 'medium';
+    box-sizing: border-box;
+    display: block;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+    padding: 0;
+    color: #111;
+    background: transparent;
+    text-align: start;
+    border: 0;
+}
+
+.nike-search-terms-container {
+    display: grid;
+    /* grid-template-columns: repeat(10, minmax(0, 1fr)); */
+    padding-top: 37px;
+    padding-bottom: 60px;
+    transform: translateX(0px);
+    opacity: 1;
+    grid-column: span 10;
+    padding-inline: 24px;
+    column-gap: 12px;
+    animation: animation-npr22l 0.6s ease-in-out 0.2s forwards;
+    transition: opacity 0.3s;
+}
+.nike-search-terms {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    height: 100%;
+    gap: 12px;
+    padding: 12px 0;
+}
+.popular-search-terms {
+    font-size: 0.875rem;
+    font-weight: 400;
+    font-family: 'nowtext';
+    color: #9e9ea0;
+}
+.popular-search-terms-items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    margin: 0;
+}
+.popular-search-terms-a {
+    text-align: center;
+    box-sizing: border-box;
+    justify-content: center;
+    cursor: pointer;
+    min-height: 34px;
+    position: relative;
+    transform: translate3d(0px, 0px, 0px);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    min-width: 92px;
+    width: auto;
+    height: 36px;
+    background-color: #f5f5f5;
+    color: #111;
+    border-radius: 24px;
+    font-size: 1rem;
+    font-weight: 500;
+    font-family: 'medium';
+    padding: 6px 16px;
+    gap: 4px;
+    flex: 0 0 auto;
+    margin: 8px 16px 8px 0px;
+}
+.menubar-list-item-container {
+    display: block;
+    width: 100%;
+    overflow: hidden;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    top: 0;
+    display: none;
+}
+.live {
+    display: block;
+    width: 100%;
+    overflow: hidden;
+}
+.menubar-list-items {
+    transform: translateX(0px);
+    right: 0px;
+    display: flex;
+    visibility: visible;
+    transition: transform 250ms;
+    background-color: #fff;
+    position: absolute;
+    overflow-x: hidden;
+    top: 0px;
+    height: 100vh;
+    width: 320px;
+    z-index: 4;
+    padding-top: 12px;
+    box-sizing: inherit;
+    animation: animation-npr22l 250ms cubic-bezier(0.6, 0, 0.1, 1);
+}
+.menubar-list-items-position {
+    flex: 0 0 320px;
+    transition: transform 250ms;
+    transform: translateX(0px);
+}
+.menubar-close {
+    display: flex;
+    padding: 6px 18px 6px 24px;
+    flex-flow: column wrap;
+    align-content: end;
+}
+.menubar-close-btn {
+    padding: 6px;
+    background: inherit;
+    color: #111;
+    width: unset;
+    min-height: unset;
+    text-align: center;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transform: translate3d(0px, 0px, 0px);
+    border: none;
+    border-radius: 30px;
+    outline: none;
+}
+.menubar-new-feature {
+    padding: 24px 0px;
+}
+.menubar-new-feature-btn {
+    padding: 8px 24px 8px 36px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 45px;
+    width: 100%;
+    font-size: 1rem;
+    font-weight: 500;
+    font-family: 'medium';
+    line-height: 1.2;
+    text-decoration: none;
+    box-sizing: border-box;
+    position: relative;
+    cursor: pointer;
+    color: #111;
+    background-color: transparent;
+    text-align: start;
+    border: 0;
+}
+.menubar-new-feature-h3 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    font-family: 'displaymedium';
+}
+.menubar-snkrs {
+    padding: 8px 24px 8px 36px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 45px;
+    width: 100%;
+    color: #111;
+    text-decoration: none;
+}
+.menubar-snkrs-h3 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+    font-family: 'displaymedium';
+}
+.menubar-jordan {
+    padding: 24px 0px;
+}
+.menubar-jordan-a {
+    color: #111;
+    display: flex;
+    padding: 8px 24px 8px 30px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 500;
+    font-family: 'displaymedium';
+}
+.menubar-jordan-a svg  {
+    transform: scale(1.33);
+}
+.menubar-jordan-a p {
+    padding-left: 12px;
+    line-height: 28px;
+    font-family: 'medium';
+}
+.menubar-learn-more {
+    padding: 48px 36px;
+}
+.menubar-learn-more-h4 {
+    font: 500 1.25rem/1.2 'displaymedium';
+    color: #707072;
+}
+.menubar-learn-more-a {
+    color: #111;
+    font-family: 'medium';
+}
+.menubar-learn-more-btn {
+    display: flex;
+    margin-top: 24px;
+}
+.menubar-learn-more-btn-sign {
+    color: #111;
+    background-color: transparent;
+    border: 1px solid #cacacb;
+    font: 500 1rem/1.5 'medium';
+    text-align: center;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    padding: 6px 16px;
+    min-height: 34px;
+    position: relative;
+    overflow: hidden;
+    transform: translate3d(0, 0, 0);
+    border-radius: 30px;
+    outline: none;
+    letter-spacing: normal;
+}
+.menubar-learn-more-btn-join {
+    margin-right: 8px;
+    color: #fff;
+    background: #111;
+    font: 500 1rem/1.5 'medium';
+    text-align: center;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    padding: 6px 16px;
+    min-height: 34px;
+    position: relative;
+    overflow: hidden;
+    transform: translate3d(0, 0, 0);
+    border-radius: 30px;
+    outline: none;
+    letter-spacing: normal;
+}
+.nike-header-user-items {
+    min-height: 248px;
+    padding: 24px 0px 150px;
+}
+.user-item-icon {
+    color: #111;
+    align-items: center;
+    display: flex;
+    min-height: 40px;
+    padding: 10px 24px 10.1px 30px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    font-family:'medium';
+    line-height: 1.2;
+}
+.user-icon {
+    margin-right: 12px;
+    box-sizing: inherit;
+    width: 24px;
+    height: 24px;
+    fill: none;
+}
+.user-item-icon p {
+    font-size: 1rem;
+    font-weight: 500;
+    font-family:'medium';
+    line-height: 1.2;
+}
+.menubar-bg {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 800ms ease, visibility 0s;
+    background-color: rgba(17, 17, 17, 0.36);
+    bottom: 0;
+    display: block;
+    left: 0;
+    position: fixed;
+    right: 0;
+    top: 0;
+    z-index: 3;
+}
+.ad-offer {
+    display: inline-block;
+    height: auto;
+    min-height: 58px;
+    box-shadow: #e5e5e5 0 -1px 0 0 inset;
+    position: relative;
+    background: #f5f5f5;
+    padding-top: 10px;
+    overflow: hidden;
+    white-space: nowrap;
+    transform: translateX(0%);
+    transition: all .5s;
+    width: 100%;
+    vertical-align: middle;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    margin-top: -1px;
+}
+.ad-offer-span {
+    display: block;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1;
+    vertical-align: middle;
+    font-family: 'nowtext';
+    color: #111;
+    background-color: transparent;
+}
+.ad-offer-a {
+    display: inline-block;
+    font-size: 12px;
+    line-height: 2;
+    font-family: 'medium';
+    background-color: transparent;
+    color: #111;
+    text-decoration: underline;
+    cursor: pointer;
+    font-weight: 500;
+    align-items: end;
+    margin-top: 4px;
+}
+.field-general {
+    position: relative;
+    margin: 0;
+}
+.field-general-photo {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: transparent;
+    transition: background-color .5s .5s;
+    /* position: absolute; */
+}
+.field-general-photo-img {
+    opacity: 1;
+    object-position: 50% 50%;
+    display: block;
+    object-fit: contain;
+    height: 100%;
+    width: 100%;
+}
+.field-general-img-tablet {
+    display: none;
+}
+.field-general-text {
+    left: 24px;
+    width: calc(100% - 48px);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    position: relative;
+    top: 0;
+    margin-top: 24px;
+    height: calc(100% - 48px);
+}
+.field-general-text-p-football {
+    margin-bottom: 8px;
+    font: 500 1rem/1.5 'medium';
+    color: #111;
+}
+.field-general-text-h1 {
+    font: 500 2.5rem/.9 'nikefutura';
+    color: #111;
+}
+.field-general-text-p-craft {
+    font: 400 1rem/1.5 'nowtext';
+    color: #111;
+    margin-top: 8px;
+}
+.field-general-text-shop {
+    display: inline-block;
+    pointer-events: auto;
+    margin-top: 18px;
+}
+.field-general-text-shop-btn {
+    display: inline-flex;
+    vertical-align: top;
+    color: #fff;
+    z-index: 1;
+    margin-left: 0;
+    margin-right: 6px;
+    margin-top: 6px;
+    max-width: 100%;
+    font: 500 1rem/1.5 'medium';
+    text-align: center;
+    text-decoration: none;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    padding: 6px 16px;
+    min-height: 34px;
+    position: relative;
+    transform: translate3d(0, 0, 0);
+    background: #111;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+}
+.feature {
+    position: relative;
+    padding-left: 0;
+    padding-right: 0;
+    overflow-x: clip;
+    margin-top: 84px;
+    width: 100%;
+}
+.feature-h2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 24px;
+    margin-left: 24px;
+    margin-right: 24px;
+    font: 500 1.5rem/1.2 'displaymedium';
+    color: #111;
+}
+.feature-just-in {
+    margin-left: -6px;
+    margin-right: -6px;
+}
+.feature-just-in::before {
+    content: '';
+    display: table;
+    box-sizing: inherit;
+}
+.nike-ava {
+    margin-top: 0;
+    vertical-align: top;
+    padding: 0;
+    width: 100%;
+    position: relative;
+    min-height: 1px;
+    overflow: hidden;
+    aspect-ratio: 0.732;
+}
+.nike-ava-in {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}
+.nike-ava-img {
+    min-height: 300px;
+    opacity: 1;
+    object-position: 50% 50%;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.nike-ava-text {
+    width: calc(100% - 48px);
+    left: 24px;
+    display: flex;
+    justify-content: flex-end;
+    height: 33.33333%;
+    top: calc(66.66667% - 24px);
+    text-align: left;
+    pointer-events: none;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    word-break: break-word;
+    flex-direction: column;
+    background: transparent;
+}
+.nike-ava-text-p {
+    font: 500 1rem/1.5 'medium';
+    color: #fff;
+    background-color: transparent;
+    margin-bottom: 8px;
+}
+.nike-ava-text-h3 {
+    font: 500 1.25rem/1.2 'displaymedium';
+    color: #fff;
+    background-color: transparent;
+}
+.nike-ava-text-shop {
+    display: inline-block;
+    pointer-events: auto;
+    margin-top: 18px;
+    background-color: transparent;
+}
+.nike-ava-text-btn {
+    display: inline-flex;
+    vertical-align: top;
+    color: #111;
+    z-index: 1;
+    margin-left: 0;
+    margin-right: 6px;
+    margin-top: 6px;
+    max-width: 100%;
+    font: 500 1rem/1.5 'medium';
+    text-align: center;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    padding: 6px 16px;
+    min-height: 34px;
+    position: relative;
+    overflow: hidden;
+    transform: translate3d(0, 0, 0);
+    background-color: #fff;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+}
+.feature-football {
+    position: relative;
+    padding-left: 0;
+    padding-right: 0;
+    overflow-x: clip;
+    width: 100%;
+    margin-top: 0;
+}
+.feature-just-in-football {
+    margin-left: 0;
+    margin-right: 0;
+}
+.feature-just-in-football::before {
+    content: '';
+    display: table;
+    box-sizing: inherit;
+}
+.shop-icons {
+    position: relative;
+    margin-top: 84px;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+}
+.shop-icons::before {
+    content: "";
+    display: table;
+    box-sizing: inherit;
+}
+.shop-icon-h2 {
+    margin-left: 24px;
+    margin-right: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 24px;
+    font: 500 1.5rem/1.2 'displaymedium';
+}
+.shop-icon-scroll {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    margin: 0 auto;
+    list-style: none;
+    padding: 0;
+    z-index: 1;
+    cursor: grab;
+}
+.gradding {
+    cursor: grabbing;
+}
+.shop-icon-items {
+    position: relative;
+    overflow: scroll;
+    transform: translate3d(0px, 0px, 0px);
+    transition-duration: 0ms;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    display: flex;
+    transition-property: transform;
+    box-sizing: content-box;
+}
+
+.shop-icon-item-v2k {
+    width: 375px;
+    transform: translateZ(0);
+    flex-shrink: 0;
+    height: 100%;
+    position: relative;
+    transition-property: transform;
+    margin: 0;
+    height: 403px;
+}
+.shop-icon-count {
+    opacity: 1;
+    position: absolute;
+    right: 24px;
+    top: 24px;
+    background: hsla(0, 0%, 7%, .4);
+    border-radius: 20px;
+    color: #fff;
+    padding: 6px 16px;
+    z-index: 2;
+    text-align: center;
+    transition: opacity .5s;
+    font: 400 0.875rem/1.5 'nowtext';
+}
+.shop-icon-v2k-shoe {
+    width: 100%;
+    height: 100%;
+    position: absolute;  
+}
+.shop-icon-v2k-img {
+    min-height: 300px;
+    opacity: 1;
+    object-position: 50% 50%;
+    display: block;
+    width: 100%;
+    height: 300%;
+    object-fit: contain;
+    transition: opacity .5s ease .3s;
+    max-width: 100%;
+    height: 375px;
+}
+.shop-icon-left-arrow {
+    display: none;
+}
+.shop-icon-right-arrow {
+    display: none;
+}
+.earth-tones {
+    position: relative;
+    color: transparent;
+    margin-top: 84px;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+    vertical-align: top;
+    width: 100%;
+    display: inline-block;
+}
+.earth-tone-top {
+    margin-block-end: 24px;
+    padding: 2px 24px 0 24px;
+    align-items: center;
+    color: #111;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.earth-tone-h2 {
+    margin: 11px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    font: 500 1.5rem/1.2 'displaymedium';
+    color: #111;
+    text-decoration: none;
+}
+.earth-tone-shop-arrow {
+    display: none;
+}
+.earth-tone-ul {
+    padding-inline-start: 24px;
+    scroll-padding: 24px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    color: inherit;
+    transition: color 250ms ease-in-out;
+    display: flex;
+    scrollbar-color: transparent transparent;
+    padding-bottom: 30px;
+    list-style: none;
+    list-style-type: none;
+}
+.earth-tone-li {
+    flex: 0 0 calc(75% - 20px);
+    margin: 0 12px 0 0;
+    padding: 0;
+    color: #111;
+    min-width: auto;
+    scroll-snap-align: start;
+    position: relative;
+    min-width: 300px;
+    min-height: 300px;
+    animation: _2qDSHYT7 2s ease-in;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    height: 100%;
+    width: 100%;
+}
+.buffer {
+    flex: 0 0 24px;
+    margin: 0px;
+}
+.earth-tone-shoe-photo {
+    position: relative;
+    margin-top: 0;
+    margin-bottom: 0;
+    aspect-ratio: 1;
+}
+.earth-tone-img {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    opacity: 1;
+    display: block;
+    object-fit: cover;
+    transition: opacity .5s ease .3s;
+    max-width: 100%;
+}
+.earth-tone-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    height: 100%;
+    padding-inline-start: 0px;
+    margin-top: 12px;
+}
+.earth-tone-field-text {
+    transition: opacity 150ms cubic-bezier(.25, .1, .25, 1), height 250ms cubic-bezier(.25, .1, .25, 1);
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.earth-tone-field-text-h3 {
+    font: 500 0.875rem/1.5 'medium';
+    color: #111;
+}
+.earth-tone-field-text-h5 {
+    font: 400 .875rem/1.5 'nowtext';
+    color: #707072;
+}
+.earth-tone-text-price {
+    position: relative;
+    padding-block-start: 8px;
+    display: flex;
+    flex-direction: column;
+}
+.earth-tone-text-price-h3 {
+    font: 500 0.875rem/1.5 'medium';
+    color: #111;
+}
+.sport {
+    position: relative;
+    padding-left: 0;
+    padding-right: 0;
+    margin-left: 24px;
+    margin-right: 21px;
+    max-width: 1824px;
+    width: auto;
+    margin-top: 84px;
+}
+.shop-by-sport {
+    margin-left: -6px;
+    margin-right: -6px;
+    display: inline-block;
+    vertical-align: top;
+    width: 100%;
+    position: relative;
+    padding-left: 6px;
+    padding-right: 0px;
+    min-height: 1px;
+}
+.sport-by {
+    margin-block-end: 24px;
+    padding: 2px 24px 0 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    justify-content: space-between;
+    color: #111;
+    width: 100%;
+}
+.sport-by-h2 {
+    margin-right: auto;
+    font: 500 1.5rem/1.2 'displaymedium';
+    color: #111;
+}
+.sport-ul {
+    padding-inline-start: 24px;
+    scroll-padding: 24px;
+    scrollbar-color: #707072 transparent;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    color: inherit;
+    transition: color 250ms ease-in-out;
+    display: flex;
+    padding-bottom: 30px;
+    list-style: none;
+    scrollbar-width: none;
+}
+.sport-li {
+    flex: 0 0 calc(75% - 20px);
+    margin: 0 12px 0 0;
+    padding: 0px;
+    color: #111;
+    min-width: auto;
+    scroll-snap-align: start;
+}
+.sport-running {
+    position: relative;
+    min-width: 300px;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    aspect-ratio: 1;
+}
+.sport-img {
+    position: absolute;
+    height: 300px;
+    width: 300px;
+    min-height: 300px;
+    opacity: 1;
+    object-position: 50% 50%;
+    display: block;
+    object-fit: cover;
+    transition: opacity .5s ease .3s;
+    max-width: 100%;
+}
+.sport-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    height: 40.33333%;
+    top: calc((66.66667% - 24px) * -1);
+    text-align: left;
+    width: 75%;
+    position: relative;
+    background: transparent;
+    left: 24px;
+
+}
+.sport-shop-arrow {
+    display: none;
+}
+.sport-text-block {
+    display: inline-block;
+    background: transparent;
+}
+.sport-text-a {
+    display: inline-flex;
+    vertical-align: top;
+    color: #111;
+    z-index: 1;
+    margin-left: 0;
+    margin-right: 6px;
+    margin-top: 6px;
+    max-width: 100%;
+    font: 500 1rem/1.5 'medium';
+    text-align: center;
+    text-decoration: none;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    padding: 6px 16px 6px;
+    min-height: 34px;
+    position: relative;
+    transform: translate3d(0, 0, 0);
+    background: #fff;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+}
+.sport-text-a::before {
+    content: '';
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    bottom: 0px;
+    right: 0px;
+    border-radius: 30px;
+}
+.sport-img-laptop {
+    display: none;
+}
+footer {
+    padding: 49px 24px;
+    width: 100%;
+    background: #fff;
+    min-height: 300px;
+    max-width: 1920px;
+    margin: auto;
+    padding-top: 26px
+}
+.empty-div-footer {
+    height: 1px;
+    background: #e5e5e5;
+    margin-bottom: 36px;
+}
+.resource {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+}
+.resource-top {
+    width: 100%;
+}
+.resource-slot {
+    box-shadow: #e5e5e5 0 -1px 0 0 inset;
+    color: #111;
+    display: block;
+}
+.resource-slot-header {
+    padding: 24px 0;
+    font: 500 1.25rem/1.2 'displaymedium';
+    list-style: none;
+    position: relative;
+    background: transparent;
+}
+.resource-text {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: start;
+}
+.resource-p {
+    font: 500 .875rem/1.5 'medium';
+}
+.resource-arrow {
+    display: flex;
+    align-items: center;   
+    flex-shrink: 0;
+}
+.resource-arrow.slot {
+    transform: rotate(180deg);
+}
+.nds-summary-control {
+    width: 24px;
+    height: 24px;
+    margin-left: 12px;
+    transition: transform 250ms cubic-bezier(0.86,0,0.07,1);
+}
+.resource-slot-1024 {
+    display: none;
+}
+.store {
+    animation: open 250ms;
+    padding-bottom: 30px;
+    display: grid;
+    color: #111;
+    box-shadow: #e5e5e5 0 -1px 0 0 inset;
+    display: none;
+}
+.store.slot {
+    display: grid;
+}
+.store-a {
+    padding-bottom: 12px;
+    font: 500 .875rem/1.5 'medium';
+    color: #707072;
+}
+.india {
+    margin-top: 24px;
+    margin-bottom: 24px;
+    width: 100%;
+    display: flex;
+    height: 21px;
+    align-items: center;
+    gap: 4px;
+    flex: 1 0 0;
+    font: 500 .875rem/1.5 'medium';
+    color: #707072;
+}
+.india-btn {
+    text-decoration: none;
+    box-sizing: border-box;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+    display: block;
+    padding: 0;
+    background: transparent;
+    text-align: start;
+    border: 0;
+    font: 500 .875rem/1.5 'nowtext';
+    color: #707072;
+}
+.india-btn-span {
+    width: 16px;
+    height: 16px;
+    display: inline-flex;
+    /* margin-inline-end: 4px; */
+    margin-inline-start: 0;
+}
+.india-btn-svg {
+    width: 16px;
+    height: 16px;
+    transform: translateY(3px);
+    content: '';
+    position: absolute;
+}
+.empty-div-footer-2 {
+    display: flex;
+    height: 1px;
+    width: 100%;
+    flex-shrink: 0;
+    background: #e5e5e5;
+}
+.empty-div-footer-3 {
+    margin-bottom: 24px;
+}
+.footer-privacy-item {
+    padding-bottom: 48px;
+}
+.footer-privacy-ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 10px;
+    align-self: stretch;
+    padding-bottom: 0px;
+    flex-wrap: wrap;
+    position: static;
+    border-top: 1px solid transparent;
+    list-style: none;
+    text-align: left;
+}
+.rights {
+    white-space: nowrap;
+}
+.rights-p {
+    font: 500 .875rem/1.5 'medium';
+    color: #707072;
+}
+.guides-slot {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.guides-text {
+    display: flex;
+    align-items: center;
+    opacity: 1;
+    color: #707072;
+}
+.guides-p {
+    font: 500 .875rem/1.5 'medium';
+    color: #707072;
+}
+.guides-arrow {
+    width: 24px;
+    height: 24px;
+}
+.guides-arrow svg {
+    transition: transform 0.3s ease;
+}
+.guides-arrow svg.rotated {
+    transform: rotate(180deg);
+    color: #111;
+}
+.guides-p.changer {
+    color: #111;
+}
+.guides-control {
+    width: auto;
+}
+.guides-control path {
+    width: 11px;
+    height: 5.5px;
+}    
+.guide-nike-air {
+    transform: translateY(-53.4%);
+    right: auto;
+    left: -13px;
+    background-color: #fff;
+    top: auto;
+    position: absolute;
+    border-radius: 8px;
+    width: 202px;
+    padding: 8px 0;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0px 4px 8px 0px rgba(17, 17, 17, 0.06), 0px 0px 24px 4px rgba(17, 17, 17, 0.03);
+    display: none;
+}
+.guide-nike-air.air {
+    display: block;
+}
+
+.nike-air {
+    list-style: none;
+    width: 100%;
+    max-width: 214px;
+    min-width: 134px;
+}
+.guide-nike-air-ul {
+    list-style: none;
+    margin: 0;
+    box-sizing: inherit;
+    max-width: 100%;
+}
+.nike-air-li {
+    padding: 6px 12px;
+    color: #707072;
+    line-height: 150%;
+    font: 500 .875rem/1.5 'medium';
+}
+.terms-li {
+    display: flex;
+    padding-left: 0;
+    color: #707072;
+    font: 500 .875rem/1.5 'medium';
+}    
+
+.drop-down-content {
+    max-height: 800px;
+    height: auto;
+    transition: max-height 250ms;
+    z-index: 3;
+    background-color: #fff;
+    padding: 0 48px 36px 48px;
+    overflow-wrap: normal;
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    overflow: hidden;
+    position: absolute;
+    overflow: hidden;
+    top: 59px;
+    left: 0;
+    right: 0;
+    transform-origin: top center;
+    display: none;
+}
+.drop-down-content.visible {
+    display: flex;
+}
+.drop-down-content-feature {
+    opacity: 1;
+    transform: translateY(0);
+    transition: transform 300ms, opacity 200ms linear;
+    transition-delay: 200ms;
+    margin-left: 12px;
+    width: 16%;
+    max-width: 214px;
+    min-width: 134px;
+    box-sizing: inherit;
+}
+.drop-down-content-ul {
+    margin: 0;
+    list-style: none;
+}
+.drop-down-content-li-head, .drop-down-content-btn {
+    font: 500 .875rem/1.5 'medium';
+    color: #111;
+    padding-top: 36px;
+    padding-bottom: 12px;
+}
+.drop-down-content-btn {
+    font: 500 .875rem/1.5 'medium';
+    text-decoration: none;
+    box-sizing: border-box;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+    display: block;
+    padding: 0;
+    color: #111;
+    background: transparent;
+    text-align: start;
+    border: 0;
+    overflow: visible;
+    margin: 0;
+    text-transform: none;
+}
+.drop-down-content-li {
+    box-sizing: inherit;
+}
+.drop-down-content-a {
+    color: #707072;
+    cursor: pointer;
+    text-decoration: none;
+    background-color: transparent;
+    line-height: 150%;
+    padding-bottom: 8px;
+    font: 500 .75rem/1.5 'medium';
+}
+.drop-down-p {
+    padding-bottom: 8px;
+}
+.nike-header-categories-btn:hover {
+    border-bottom: 2px solid;
+    margin-bottom: -2px;
+}
+.drop-down-p:hover {
+    color: #111;
+}
+.nike-header-laptop-symbol {
+    display: none;
+}
+.nike-search-laptop {
+    display: none;
+}
+.search-container-background-drak {
+    display: none;
+}
+.field-general-img-laptop {
+    display: none;
+}
+.field-general-img-laptop-l {
+    display: none;
+}
